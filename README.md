@@ -20,20 +20,23 @@ AI-generated garbled text, so every word stays crisp and legible.
 ### A hand-drawn world map
 
 Across the top runs "WHERE IT HAPPENED", a world map I drew as
-simplified continent shapes, with six numbered, colour-coded pins for
-the main stories — 1 Sarov, 2 Papua, 3 Caracas, 4 Gaza, 5 Kyiv,
-6 Beijing. Each story in the grid carries its pin's number and colour,
-so the map threads straight into the stories below it.
+simplified continent shapes with ocean labels (Pacific, Atlantic,
+Indian Ocean) and a dashed equator, with six numbered, colour-coded
+pins for the main stories — 1 Sarov, 2 Papua, 3 Caracas, 4 Gaza,
+5 Kyiv, 6 Beijing. Each story in the grid carries its pin's number
+and colour, so the map threads straight into the stories below it.
 
 ### News writing, not captions
 
 The page reads like a real front page: a masthead, a lead article on
 the Sarov blast with a dateline, a byline and two columns of text, then
 all 40 stories in a four-column grid, grouped by region, each with a
-number, a dateline, a headline and the key fact. Every fact comes from
-the day's reporting (AP, SCMP, Just Security's Early Edition for
-4 December 2026, Reuters, the WSB/AP world wire and Open Chronicle).
-Nothing is invented.
+number, a dateline, a headline and the key fact. The grid uses larger
+bold headlines, hairline column dividers, and a region name on the
+first item of each region, so it scans cleanly even at small size.
+Every fact comes from the day's reporting (AP, SCMP, Just Security's
+Early Edition for 4 December 2026, Reuters, the WSB/AP world wire and
+Open Chronicle). Nothing is invented.
 
 ## The 40 stories
 
@@ -51,8 +54,7 @@ crackdown. 8. Sheffield — three charged over the Forgemasters plant.
 raises rates to 6%. 13. Sydney — city bakes at 39°C. 14. Sydney —
 Woolworths data incident. 15. Paris — 'human zoo' remains go home.
 
-**Middle East (16–21):** 16. Gaza — stabilisation force 'could enter
-in a month'. 17. Riyadh — Houthis strike a Saudi base; Syria's navy
+**Middle East (16–21):** 16. Gaza — Gaza force 'within a month'. 17. Riyadh — Houthis strike a Saudi base; Syria's navy
 chief killed. 18. Tehran — Iran hosts a Eurasian summit amid sanctions.
 19. Beirut — Hezbollah backers block roads. 20. Jerusalem — Eisenkot
 nears power. 21. Washington — Iran-linked hackers stole US inmate data.
@@ -63,7 +65,7 @@ Huang. 24. Washington — Trump signs 63 pardons. 25. Minnesota —
 Democrats win their 260th House seat. 26. Washington — judge frees
 Princeton student held by ICE. 27. California — storm kills at least
 three. 28. Port-au-Prince — forces breach a gang stronghold.
-29. Ottawa — Canada to miss climate targets. 30. Washington — Trump
+29. Ottawa — Canada to miss climate goals. 30. Washington — Trump
 denies a plan to sack Hegseth.
 
 **Africa (31–35):** 31. Kinshasa — Congo Ebola outbreak: 12,550 cases,
@@ -93,6 +95,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## Files
 
 - `main.ts` — the entrypoint; copies `entry.png` to the output directory.
-- `entry.png` — the image, 1024×1024 PNG, 216,463 bytes,
-  sha256 `11de264902ffaa7e1b60c14c5c5580ebe4ecd79d16302b130f3633dc12988d76`.
+- `entry.png` — the image, 1024×1024 PNG, 224,788 bytes,
+  sha256 `8491c26d3719adde3c83ab6781107ff52bd49c3d86b7c3666f370adfd1fc004a`.
 - `LICENSE` — MIT.
