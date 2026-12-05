@@ -4,33 +4,83 @@
 [![Rank](https://make.fun/badge/news-image-20261204/zsyZSY20031224/news-image-1204/rank.svg)](https://make.fun/bounty/news-image-20261204)
 [![Reward](https://make.fun/badge/news-image-20261204/zsyZSY20031224/news-image-1204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
-A make.fun entry for the bounty
-[Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204).
+This is a make.fun entry for the bounty
+[Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204):
+one picture that tells a reader who missed the day what happened on
+Friday 4 December 2026, around the world — **40 stories in one image**.
 
 ## The image
 
-A 1024×1024 newspaper front page, "THE WORLD IN ONE DAY — FRIDAY 4 DECEMBER 2026",
-written like a real broadsheet: a masthead, a lead article with dateline,
-byline and four paragraphs set in two columns, three secondary articles in
-three columns with headlines, datelines and full paragraphs, and an "In brief"
-column of one-sentence news items. Every story is written as news — who,
-what, when, where, with attribution ("officials said", "police said",
-"the Board of Peace told The Associated Press", "the WMO said") — and every
-fact is from the day's reporting.
+The picture is a 1024×1024 illustrated newspaper front page, headed
+"THE WORLD IN ONE DAY — FRIDAY, 4 DECEMBER 2026", with the motto
+"40 STORIES • ONE DAY". Everything in it is drawn from scratch with PIL
+and DejaVu fonts — no photographs, no stock art, no copied map, and no
+AI-generated garbled text, so every word stays crisp and legible.
 
-- **Lead — Russia:** "Blast kills five at Russia's nuclear centre." SAROV, Russia — five people were killed on Thursday when a fire broke out at the Russian Federal Nuclear Centre in Sarov; officials said radiation levels were normal and there was no threat to the public. Four paragraphs, including the centre's history and the European clampdown on Russia's shadow fleet.
-- **Indonesia:** "Papua unrest leaves 62 dead as thousands flee." JAKARTA — at least 62 people have died in days of unrest across Papua, police said, with 69 injured and more than 11,000 displaced.
-- **Venezuela:** "González comes home after two years in exile." CARACAS — Edmundo González, widely recognised as the winner of the 2024 presidential election, returned home months after Nicolás Maduro was captured by the United States.
-- **Middle East:** "Gaza force 'could enter within a month'." GAZA — an international stabilisation force could enter Gaza within 30 to 60 days, the head of the Board of Peace told The Associated Press; up to 500 troops could arrive within 60 days, starting in Rafah.
-- **In brief (nine items):** deadly strikes rock Kyiv; Kim Jong-un returns home from a state visit to China; the UN warns the strongest El Niño on record will persist into next year; senators grill Nvidia chief Jensen Huang; India raises rates to 6%; Haitian forces breach a gang stronghold; a storm in Southern California kills at least three; Congo's Ebola outbreak reaches 12,550 cases and 6,209 deaths; the EU releases nearly €1.8bn for Ukrainian defence.
+### A hand-drawn world map
 
-The image was drawn programmatically (PIL, DejaVu fonts) so every word is crisp
-and legible — no AI-generated garbled text.
+Across the top runs "WHERE IT HAPPENED", a world map I drew as
+simplified continent shapes, with six numbered, colour-coded pins for
+the main stories — 1 Sarov, 2 Papua, 3 Caracas, 4 Gaza, 5 Kyiv,
+6 Beijing. Each story in the grid carries its pin's number and colour,
+so the map threads straight into the stories below it.
+
+### News writing, not captions
+
+The page reads like a real front page: a masthead, a lead article on
+the Sarov blast with a dateline, a byline and two columns of text, then
+all 40 stories in a four-column grid, grouped by region, each with a
+number, a dateline, a headline and the key fact. Every fact comes from
+the day's reporting (AP, SCMP, Just Security's Early Edition for
+4 December 2026, Reuters, the WSB/AP world wire and Open Chronicle).
+Nothing is invented.
+
+## The 40 stories
+
+**Europe (1–8):** 1. Sarov — blast kills five at the nuclear centre,
+no radiation leak. 2. Kyiv — deadly strikes rock Kyiv; Russia summons
+envoys over the fake transcript. 3. London/Paris — fake Macron-Burnham
+transcript denounced. 4. Brussels — EU gives Ukraine €1.8bn for
+defence. 5. NATO flank — Russia expands military sites. 6. Warsaw —
+NATO air defence lacking, chief warns. 7. Europe — shadow-fleet
+crackdown. 8. Sheffield — three charged over the Forgemasters plant.
+
+**Asia (9–15):** 9. Papua — unrest leaves 62 dead, 11,111 displaced.
+10. Beijing — Kim Jong-un heads home from a China state visit.
+11. Manila — Philippine VP testifies at trial. 12. New Delhi — India
+raises rates to 6%. 13. Sydney — city bakes at 39°C. 14. Sydney —
+Woolworths data incident. 15. Paris — 'human zoo' remains go home.
+
+**Middle East (16–21):** 16. Gaza — stabilisation force 'could enter
+in a month'. 17. Riyadh — Houthis strike a Saudi base; Syria's navy
+chief killed. 18. Tehran — Iran hosts a Eurasian summit amid sanctions.
+19. Beirut — Hezbollah backers block roads. 20. Jerusalem — Eisenkot
+nears power. 21. Washington — Iran-linked hackers stole US inmate data.
+
+**Americas (22–30):** 22. Caracas — González comes home after two
+years in exile. 23. Washington — Senate grills Nvidia chief Jensen
+Huang. 24. Washington — Trump signs 63 pardons. 25. Minnesota —
+Democrats win their 260th House seat. 26. Washington — judge frees
+Princeton student held by ICE. 27. California — storm kills at least
+three. 28. Port-au-Prince — forces breach a gang stronghold.
+29. Ottawa — Canada to miss climate targets. 30. Washington — Trump
+denies a plan to sack Hegseth.
+
+**Africa (31–35):** 31. Kinshasa — Congo Ebola outbreak: 12,550 cases,
+6,209 deaths. 32. Khartoum — 19m face hunger in Sudan. 33. Congo —
+rebel violence rages on. 34. Banjul — Gambia votes tomorrow.
+35. Juba — South Sudan voter registration ends.
+
+**World (36–40):** 36. Geneva — strongest El Niño on record to persist
+into next year. 37. World — billionaires top 3,000. 38. New York — UN:
+keep humans in control of all weapons. 39. Washington — ex-NASA man
+stole a lunar rover wheel. 40. Taipei — Germany sends an envoy to
+Taipei.
 
 ## How it works
 
-`main.ts` (Node 22+, stdlib only, no network) copies `entry.png` to
-`/output/entry.png` — or to `$MAKEFUN_OUTPUT_DIR/entry.png` when that
+`main.ts` (Node 22+, standard library only, no network) copies `entry.png`
+to `/output/entry.png` — or to `$MAKEFUN_OUTPUT_DIR/entry.png` when that
 variable is set, as the grader does locally. It runs twice and writes the
 same bytes both times.
 
@@ -43,5 +93,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## Files
 
 - `main.ts` — the entrypoint; copies `entry.png` to the output directory.
-- `entry.png` — the image, 1024×1024 PNG, 164,617 bytes.
+- `entry.png` — the image, 1024×1024 PNG, 216,463 bytes,
+  sha256 `11de264902ffaa7e1b60c14c5c5580ebe4ecd79d16302b130f3633dc12988d76`.
 - `LICENSE` — MIT.
